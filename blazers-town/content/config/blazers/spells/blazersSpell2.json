@@ -43,7 +43,6 @@
 		"levels" : {
 			"base" : {
 				"power" : 10,
-				"aiValue" : 50,
 				"targetModifier" : {
 					"smart" : true
 				}
@@ -53,54 +52,59 @@
 
 				"cost" : 0,
 				"range" : "0",
-				"effects" : {
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"health1" : {
-						"type" : "STACK_HEALTH",
-						"val" : 20,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"redeem2" : {
-						"type" : "HP_REGENERATION",
-						"val" : 70,
-						"valueType" : "BASE_NUMBER",
-						"duration" : [
-							"UNTIL_ATTACK",
-							"N_TURNS"
-						],
-						"turns" : 4
-					},
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"damage1" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 20,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"health1" : {
+								"type" : "STACK_HEALTH",
+								"val" : 20,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"redeem2" : {
+								"type" : "HP_REGENERATION",
+								"val" : 70,
+								"valueType" : "BASE_NUMBER",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 4
+							},
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"damage1" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 20,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
 
-					"speed" : {
-						"type" : "STACKS_SPEED",
-						"val" : 3,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 3,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							}
+						}
 					}
 				}
 			},
@@ -109,53 +113,58 @@
 
 				"cost" : 0,
 				"range" : "0",
-				"effects" : {
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"health1" : {
-						"type" : "STACK_HEALTH",
-						"val" : 30,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"redeem2" : {
-						"type" : "HP_REGENERATION",
-						"val" : 85,
-						"valueType" : "BASE_NUMBER",
-						"duration" : [
-							"UNTIL_ATTACK",
-							"N_TURNS"
-						],
-						"turns" : 4
-					},
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"damage1" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 30,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 4
-					},
-					"speed" : {
-						"type" : "STACKS_SPEED",
-						"val" : 4,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 4
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"health1" : {
+								"type" : "STACK_HEALTH",
+								"val" : 30,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"redeem2" : {
+								"type" : "HP_REGENERATION",
+								"val" : 85,
+								"valueType" : "BASE_NUMBER",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 4
+							},
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"damage1" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 30,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 4,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 4
+							}
+						}
 					}
 				}
 			},
@@ -164,53 +173,58 @@
 
 				"cost" : 0,
 				"range" : "0",
-				"effects" : {
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"health1" : {
-						"type" : "STACK_HEALTH",
-						"val" : 40,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"redeem2" : {
-						"type" : "HP_REGENERATION",
-						"val" : 100,
-						"valueType" : "BASE_NUMBER",
-						"duration" : [
-							"UNTIL_ATTACK",
-							"N_TURNS"
-						],
-						"turns" : 5
-					},
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"damage1" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 40,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"speed" : {
-						"type" : "STACKS_SPEED",
-						"val" : 4,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"health1" : {
+								"type" : "STACK_HEALTH",
+								"val" : 40,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"redeem2" : {
+								"type" : "HP_REGENERATION",
+								"val" : 100,
+								"valueType" : "BASE_NUMBER",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 5
+							},
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"damage1" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 40,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 4,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							}
+						}
 					}
 				}
 			},
@@ -219,53 +233,58 @@
 
 				"cost" : 0,
 				"range" : "0",
-				"effects" : {
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"val" : 2,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"health1" : {
-						"type" : "STACK_HEALTH",
-						"val" : 50,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"redeem2" : {
-						"type" : "HP_REGENERATION",
-						"val" : 120,
-						"valueType" : "BASE_NUMBER",
-						"duration" : [
-							"UNTIL_ATTACK",
-							"N_TURNS"
-						],
-						"turns" : 5
-					},
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"damage1" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"val" : 50,
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "N_TURNS",
-						"turns" : 5
-					},
-					"speed" : {
-						"type" : "STACKS_SPEED",
-						"val" : 5,
-						"valueType" : "BASE_NUMBER",
-						"duration" : "N_TURNS",
-						"turns" : 5
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"val" : 2,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"health1" : {
+								"type" : "STACK_HEALTH",
+								"val" : 50,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"redeem2" : {
+								"type" : "HP_REGENERATION",
+								"val" : 120,
+								"valueType" : "BASE_NUMBER",
+								"duration" : [
+									"UNTIL_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 5
+							},
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"damage1" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"val" : 50,
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							},
+							"speed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 5,
+								"valueType" : "BASE_NUMBER",
+								"duration" : "N_TURNS",
+								"turns" : 5
+							}
+						}
 					}
 				}
 			}

@@ -9,8 +9,7 @@
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					"id" : 0
+					}
 				},
 				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
@@ -24,7 +23,6 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
 					"upgrades" : "mageGuild1"
 				},
 				"mageGuild3" : {
@@ -39,7 +37,6 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" : {
@@ -54,7 +51,6 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
 					"upgrades" : "mageGuild3"
 				},
 				"mageGuild5" : {
@@ -69,7 +65,6 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					"id" : 4,
 					"upgrades" : "mageGuild4"
 				},
 				"tavern" : {
@@ -78,8 +73,7 @@
 					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					"id" : 5
+					}
 				},
 				"fort" : {
 					"name" : "堡垒",
@@ -88,8 +82,7 @@
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					"id" : 7
+					}
 				},
 				"citadel" : {
 					"name" : "大本营",
@@ -98,7 +91,6 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
 					"upgrades" : "fort"
 				},
 				"castle" : {
@@ -109,13 +101,11 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 9,
 					"upgrades" : "citadel"
 				},
 				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					"id" : 10,
 					"mode" : "auto"
 				},
 				"townHall" : {
@@ -124,7 +114,6 @@
 					"cost" : {
 						"gold" : 2500
 					},
-					"id" : 11,
 					"requires" : [
 						"tavern"
 					],
@@ -148,7 +137,6 @@
 							"marketplace"
 						]
 					],
-					"id" : 12,
 					"upgrades" : "townHall"
 				},
 				"capitol" : {
@@ -157,7 +145,6 @@
 					"cost" : {
 						"gold" : 10000
 					},
-					"id" : 13,
 					"requires" : [
 						"castle"
 					],
@@ -169,8 +156,7 @@
 					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					"id" : 14
+					}
 				},
 				"resourceSilo" : {
 					"description" : "物资仓库每天为你额外提供1宝石。",
@@ -184,8 +170,7 @@
 					],
 					"produce" : {
 						"gems" : 1
-					},
-					"id" : 15
+					}
 				},
 				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩炮。",
@@ -194,8 +179,7 @@
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "ballista",
-					"id" : 16
+					"warMachine" : "ballista"
 				},
 				"special1" : {
 					"description" : "观察哨可扩大城镇周围的可视范围。",
@@ -204,11 +188,10 @@
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"height" : "average",
+					"bonuses" : [ { "type" : "SIGHT_RADIUS", "val" : 1 } ],
 					"requires" : [
 						"fort"
-					],
-					"id" : 17
+					]
 				},
 				"special2" : {
 					"name" : "坎儿井",
@@ -240,8 +223,7 @@
 								]
 							}
 						]
-					},
-					"id" : 21
+					}
 				},
 				"special3" : {
 					"description" : "英灵峡谷使每个来访英雄的攻击力+1。",
@@ -262,8 +244,7 @@
 								}
 							}
 						]
-					},
-					"id" : 22
+					}
 				},
 				"horde1" : {
 					"description" : "城建处使豹人的产量每周+7。",
@@ -280,8 +261,7 @@
 					"upgrades" : "dwellingLvl1",
 					"cost" : {
 						"gold" : 1000
-					},
-					"id" : 18
+					}
 				},
 				"horde1Upg" : {
 					"description" : "城建处使豹人精英的产量每周+7。",
@@ -310,8 +290,7 @@
 							"propagator" : "PLAYER",
 							"type" : "RECEPTIVE"
 						}
-					],
-					"id" : 26
+					]
 				},
 				"dwellingLvl1" : {
 					"description" : "房舍允许你招募豹人。",
@@ -323,8 +302,7 @@
 					},
 					"requires" : [
 						"fort"
-					],
-					"id" : 30
+					]
 				},
 				"dwellingLvl2" : {
 					"description" : "眼魔巢穴允许你招募飞翼眼魔。",
@@ -335,8 +313,7 @@
 					},
 					"requires" : [
 						"fort"
-					],
-					"id" : 31
+					]
 				},
 				"dwellingLvl3" : {
 					"description" : "光明神坛允许你招募光元素。",
@@ -351,8 +328,7 @@
 						[
 							"mageGuild1"
 						]
-					],
-					"id" : 32
+					]
 				},
 				"dwellingLvl4" : {
 					"description" : "魔法阁允许你招募玛雅法师",
@@ -371,8 +347,7 @@
 						[
 							"mageGuild1"
 						]
-					],
-					"id" : 33
+					]
 				},
 				"dwellingLvl5" : {
 					"description" : "修武馆允许你招募魔剑痴。",
@@ -387,8 +362,7 @@
 						[
 							"dwellingLvl3"
 						]
-					],
-					"id" : 34
+					]
 				},
 				"dwellingLvl6" : {
 					"description" : "角斗场允许你招募光辉战士。",
@@ -407,8 +381,7 @@
 						[
 							"dwellingLvl4"
 						]
-					],
-					"id" : 35
+					]
 				},
 				"dwellingLvl7" : {
 					"description" : "光翼神殿允许你招募光翼神兵。",
@@ -433,8 +406,7 @@
 								"dwellingLvl7b"
 							]
 						]
-					],
-					"id" : 36
+					]
 				},
 				"dwellingUpLvl1" : {
 					"description" : "高级房舍允许你招募豹人精英。",
@@ -444,7 +416,6 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"id" : 37,
 					"upgrades" : "dwellingLvl1"
 				},
 				"dwellingUpLvl2" : {
@@ -455,7 +426,6 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"id" : 38,
 					"upgrades" : "dwellingLvl2"
 				},
 				"dwellingUpLvl3" : {
@@ -466,7 +436,6 @@
 						"ore" : 5,
 						"wood" : 5
 					},
-					"id" : 39,
 					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" : {
@@ -479,7 +448,6 @@
 						"crystal" : 5,
 						"gold" : 1500
 					},
-					"id" : 40,
 					"upgrades" : "dwellingLvl4"
 				},
 				"dwellingUpLvl5" : {
@@ -494,7 +462,6 @@
 						"crystal" : 1,
 						"gems" : 1
 					},
-					"id" : 41,
 					"upgrades" : "dwellingLvl5"
 				},
 				"dwellingUpLvl6" : {
@@ -506,7 +473,6 @@
 						"gold" : 3000,
 						"sulfur" : 10
 					},
-					"id" : 42,
 					"requires" : [
 						"mageGuild2"
 					],
@@ -521,7 +487,6 @@
 						"wood" : 10,
 						"gems" : 20
 					},
-					"id" : 43,
 					"requires" : [
 						"mageGuild2"
 					],

@@ -1,5 +1,7 @@
 {
+	"compatibility" : { "min" : "1.8.0" },
 	"changelog" : {
+		"1.04" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Updated legacy spell effect definitions.", "Corrected adventure map object masks."],
 		"1.03" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Enchanted to COMBAT_EVENT_TRIGGER definitions.",
@@ -12,7 +14,7 @@
 	"description" : "Blazers Town",
 	"author" : "红枫居士, Olegmods.INC (T7 def author)",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "1.03",
+	"version" : "1.04",
 	"modType" : "Town",
 	"language" : "chinese",
 	"depends" : [

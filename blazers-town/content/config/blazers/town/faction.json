@@ -6,7 +6,7 @@
 			"130px" : "blazers/130bla"
 		},
 		"name" : "开拓团",
-		"nativeTerrain" : "rough",
+		"nativeTerrain" : [ "rough" ],
 		"boat" : "boatCastle",
 		"town" : {
 			"musicTheme" : [
