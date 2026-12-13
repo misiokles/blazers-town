@@ -188,7 +188,12 @@
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"bonuses" : [ { "type" : "SIGHT_RADIUS", "val" : 1 } ],
+					"bonuses" : [
+						{
+							"type" : "SIGHT_RADIUS",
+							"val" : 1
+						}
+					],
 					"requires" : [
 						"fort"
 					]
